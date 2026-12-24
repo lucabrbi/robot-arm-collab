@@ -17,21 +17,6 @@ https://github.com/user-attachments/assets/3380dcb3-bd34-4100-9e67-847a25f77559
 
 </div>
 
-## Features
-
-- **Five-joint arm with a parallel gripper**, driven from the keyboard in Cartesian mode (move the gripper target) or Joints mode (sliders per joint).
-- **Closed-form inverse kinematics** with joint limits, wrist-roll selection that never spins the long way round, and workspace-edge sliding when a target is out of reach.
-- **Rigid-body physics** (cannon-es) at a fixed 120 Hz step, tuned so blocks stack and stay stacked.
-- **Auto-Build**: pick a Tower, Pyramid, Wall or Staircase and the arm plans and builds it from whatever layout the blocks are in, re-grasping and re-placing when a check fails.
-- **Record and Autopilot**: record your inputs, replay them, scrub the timeline, change speed (0.5x to 4x). A replay is checked against the recorded end state.
-- **Challenges**: Tower of 3 and Pyramid with a translucent ghost target, timer and remembered best times.
-- **Export / import** recordings as validated JSON.
-- **Xbox controller support** with analog sticks and rumble, usable together with the keyboard. See the [mapping](docs/USAGE.md#controller).
-- **X-ray rendering**: a translucent wireframe arm, holographic blocks and a true-scale work mat, with a lighter mode for slower machines (`G`).
-- **Live instruments**: plan view, joint readings, tool height trace and a per-joint activity map of every recording.
-- **Camera presets**, optional synthesized sound, clean (UI-free) mode and a touch-friendly layout.
-- **No build step**: plain ES modules, Three.js and cannon-es from a pinned CDN import map.
-
 ## Stills
 
 <div align="center">
@@ -55,6 +40,21 @@ https://github.com/user-attachments/assets/3380dcb3-bd34-4100-9e67-847a25f77559
 **Stills and GIF by [Luca Barbieri](https://github.com/Lucabrbi).**
 
 These are the simulator's own models, moved by its own kinematics and physics (the falling tower was given a push). `npm run stills` renders them through a simulated camera lens, so focus blur, multiple exposure and film grain are added there and are not part of the live view. The clip runs at about 2.7 times real speed.
+
+## Features
+
+- **Five-joint arm with a parallel gripper**, driven from the keyboard in Cartesian mode (move the gripper target) or Joints mode (sliders per joint).
+- **Closed-form inverse kinematics** with joint limits, wrist-roll selection that never spins the long way round, and workspace-edge sliding when a target is out of reach.
+- **Rigid-body physics** (cannon-es) at a fixed 120 Hz step, tuned so blocks stack and stay stacked.
+- **Auto-Build**: pick a Tower, Pyramid, Wall or Staircase and the arm plans and builds it from whatever layout the blocks are in, re-grasping and re-placing when a check fails.
+- **Record and Autopilot**: record your inputs, replay them, scrub the timeline, change speed (0.5x to 4x). A replay is checked against the recorded end state.
+- **Challenges**: Tower of 3 and Pyramid with a translucent ghost target, timer and remembered best times.
+- **Export / import** recordings as validated JSON.
+- **Xbox controller support** with analog sticks and rumble, usable together with the keyboard. See the [mapping](docs/USAGE.md#controller).
+- **X-ray rendering**: a translucent wireframe arm, holographic blocks and a true-scale work mat, with a lighter mode for slower machines (`G`).
+- **Live instruments**: plan view, joint readings, tool height trace and a per-joint activity map of every recording.
+- **Camera presets**, optional synthesized sound, clean (UI-free) mode and a touch-friendly layout.
+- **No build step**: plain ES modules, Three.js and cannon-es from a pinned CDN import map.
 
 ## Screenshots
 
