@@ -52,6 +52,8 @@ https://github.com/user-attachments/assets/3380dcb3-bd34-4100-9e67-847a25f77559
 
 </div>
 
+**Stills and GIF by [Luca Barbieri](https://github.com/Lucabrbi).**
+
 These are the simulator's own models, moved by its own kinematics and physics (the falling tower was given a push). `npm run stills` renders them through a simulated camera lens, so focus blur, multiple exposure and film grain are added there and are not part of the live view. The clip runs at about 2.7 times real speed.
 
 ## Screenshots
@@ -176,7 +178,7 @@ See [ROADMAP.md](ROADMAP.md).
 - [Three.js](https://threejs.org/) for rendering (MIT), loaded from [jsDelivr](https://www.jsdelivr.com/).
 - [cannon-es](https://github.com/pmndrs/cannon-es) for rigid-body physics (MIT).
 - Built by [Aluinn McDonald](https://github.com/aluinn), with help from [Claude Code](https://claude.com/claude-code).
-- Controller support, graphics and interface redesign by [Luca Barbieri](https://github.com/Lucabrbi). The controller work builds on an earlier project of Luca's: taking apart a program so that a cheap drone could be flown with an Xbox controller.
+- Controller support, graphics and interface redesign, stills and GIF by [Luca Barbieri](https://github.com/Lucabrbi). The controller work builds on an earlier project of Luca's: taking apart a program so that a cheap drone could be flown with an Xbox controller.
 
 ## License
 
