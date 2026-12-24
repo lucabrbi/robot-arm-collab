@@ -15,7 +15,7 @@ export default [
   },
   {
     // page.evaluate callbacks run in the browser
-    files: ['scripts/screenshots.mjs', 'scripts/bench.mjs', 'tests/e2e/**/*.js'],
+    files: ['scripts/screenshots.mjs', 'scripts/stills.mjs', 'scripts/bench.mjs', 'tests/e2e/**/*.js'],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
 ];

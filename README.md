@@ -32,6 +32,28 @@ https://github.com/user-attachments/assets/3380dcb3-bd34-4100-9e67-847a25f77559
 - **Camera presets**, optional synthesized sound, clean (UI-free) mode and a touch-friendly layout.
 - **No build step**: plain ES modules, Three.js and cannon-es from a pinned CDN import map.
 
+## Stills
+
+<div align="center">
+
+<img src="docs/assets/stills/build.gif" alt="The wireframe arm picks up the last green block and sets it on top of a pyramid while the camera moves around it" width="100%">
+
+<img src="docs/assets/stills/strobe.jpg" alt="Seven exposures of the arm carrying a blue block from left to right, fanned out symmetrically around the base" width="100%">
+
+<img src="docs/assets/stills/collapse.jpg" alt="A tower of six blocks caught in mid-air as it falls next to the arm" width="100%">
+
+<img src="docs/assets/stills/grip.jpg" alt="Close-up of a blue block held in the gripper, with the base of the arm out of focus behind it" width="100%">
+
+<img src="docs/assets/stills/dial.jpg" alt="Seven exposures of the arm seen from straight above, spread like a fan over the marked work mat" width="100%">
+
+| | |
+| --- | --- |
+| <img src="docs/assets/stills/pyramid.jpg" alt="The finished pyramid in focus with the arm behind it" width="440"> | <img src="docs/assets/stills/joint.jpg" alt="Close-up of the wrist joint with its motor visible through the shell" width="440"> |
+
+</div>
+
+These are the simulator's own models, moved by its own kinematics and physics (the falling tower was given a push). `npm run stills` renders them through a simulated camera lens, so focus blur, multiple exposure and film grain are added there and are not part of the live view. The clip runs at about 2.7 times real speed.
+
 ## Screenshots
 
 | | |
@@ -91,6 +113,7 @@ Open the printed URL. You need a network connection on first load, because Three
 | `npm run typecheck` | TypeScript `checkJs` over `src/` |
 | `npm run build` | Copy the static site to `dist/` and verify it |
 | `npm run screenshots` | Regenerate `docs/assets/screenshot-*.png` |
+| `npm run stills` | Regenerate the stills and the GIF in `docs/assets/stills/` |
 | `npm run bench` | Measure simulation step cost, see [PERFORMANCE](docs/PERFORMANCE.md) |
 
 Add `?debug` to the URL to expose `window.__app` (arm, physics, actions) for scripting and tests.

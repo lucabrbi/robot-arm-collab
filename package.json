@@ -28,6 +28,7 @@
     "test:e2e": "playwright test",
     "build": "node scripts/build.mjs",
     "screenshots": "node scripts/screenshots.mjs",
+    "stills": "node scripts/stills.mjs",
     "bench": "node scripts/bench.mjs"
   },
   "devDependencies": {

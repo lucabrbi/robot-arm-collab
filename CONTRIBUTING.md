@@ -26,6 +26,7 @@ For the end-to-end test, install a browser once: `npx playwright install chromiu
 | `npm run test:e2e` | Playwright smoke test |
 | `npm run build` | Build `dist/` and verify it |
 | `npm run screenshots` | Regenerate README screenshots |
+| `npm run stills` | Regenerate the README stills and GIF |
 | `npm run bench` | Simulation timing |
 
 Open the app with `?debug` to get `window.__app` in the console (arm, physics, actions, `simStep()`), which is handy for reproducing bugs.
